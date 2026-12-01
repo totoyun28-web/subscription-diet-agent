@@ -6,8 +6,13 @@
 - 외부 API 없음 · 비용 없음 · Python + Streamlit
 - PC·모바일 화면 모두 지원
 
-![입력 화면](images/input.png)
-![결과 화면](images/result.png)
+### 화면 미리보기
+
+| ① 구독 입력 | ② 해지 추천 결과 |
+|:---:|:---:|
+| <img src="images/input.png" width="420"> | <img src="images/result.png" width="420"> |
+
+<p align="center"><img src="images/mobile.png" width="260"><br><sub>모바일 화면</sub></p>
 
 ## 주요 기능
 
