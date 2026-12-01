@@ -10,9 +10,9 @@
 
 | ① 구독 입력 | ② 해지 추천 결과 |
 |:---:|:---:|
-| <img src="images/input.png" width="420"> | <img src="images/result.png" width="420"> |
+| <img src="images/screen_input.png" width="420"> | <img src="images/screen_result.png" width="420"> |
 
-<p align="center"><img src="images/mobile.png" width="260"><br><sub>모바일 화면</sub></p>
+<p align="center"><img src="images/screen_mobile.png" width="260"><br><sub>모바일 화면</sub></p>
 
 ## 주요 기능
 
